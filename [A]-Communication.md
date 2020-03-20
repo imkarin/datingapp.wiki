@@ -11,3 +11,6 @@ We've created a private Slack channel for our team to text each other in. Here, 
 * Letting the team know when a piece of code has been updated, and on which branch.
 * Communicating when the wiki has been updated with research/progress documentation.
 * Asking each other for help.
+
+## Repo and Wiki
+We'll communicate changes in our repository (commit messages) and wiki in English. The same goes for comments in our code.

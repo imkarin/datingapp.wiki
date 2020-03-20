@@ -9,7 +9,7 @@ The conventions we handle during this project will be listed down below. We will
 
 All team members agreed on using double quotation marks (") for assigning strings to variables. This will make it easier for us to use single quotation marks (') when needed. For example:
 
-`let sentence = "Kayla's favourite movie is Inception."`
+`let sentence = "Kayla's favourite movie is Inception.";`
 
 **Variable names**
 

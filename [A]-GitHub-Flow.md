@@ -14,7 +14,7 @@ Instead of keeping work local, and committing only large blobs of code, we striv
 Everytime we update a segment of code, or complete a functionality, we commit the code to the branch we work on.
 
 ## Commit messages
-We will stick to the seven golden rules of commit messages, found in [this article](https://chris.beams.io/posts/git-commit):
+We will stick to the seven golden rules of commit messages, found in [this article](https://chris.beams.io/posts/git-commit), as long as they apply to us:
 
 1. [Separate subject from body with a blank line](https://chris.beams.io/posts/git-commit/#separate)
 2. [Limit the subject line to 50 characters](https://chris.beams.io/posts/git-commit/#limit-50)

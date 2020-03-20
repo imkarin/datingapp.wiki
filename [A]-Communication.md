@@ -1,5 +1,3 @@
-# Communication agreements
-
 ## Videocall sessions
 In daily videocall sessions, we'll determine the work that needs to be done and the distribution of it.
 

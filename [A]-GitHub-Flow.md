@@ -25,3 +25,8 @@ We will stick to the seven golden rules of commit messages, found in [this artic
 7. [Use the body to explain what and why vs. how](https://chris.beams.io/posts/git-commit/#why-not-how)
 
 We'll also be categorizing our commits using [Gitmoji](https://gitmoji.carloscuesta.me/), to make our commit messages easier to find.
+
+## Sources
+de Vries, D. (2018, September 9). Using GitHub as a team. Retrieved from https://medium.com/@dandevri/using-github-as-a-team-61f189eaa8ff
+
+How to Write a Git Commit Message. (n.d.). Retrieved March 20, 2020, from https://chris.beams.io/posts/git-commit/

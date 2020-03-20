@@ -4,7 +4,7 @@ This project is created for the bachelor Communication & Multimedia Design at th
 
 ## Table of contents 📜
 * [Communication & agreements](#communication--agreements-)
-* [Research documentation](#research-documentation-
+* [Research documentation](#research-documentation-)
 * [Weekly progress](#weekly-progress-)
 * [Sources](#sources-)
 

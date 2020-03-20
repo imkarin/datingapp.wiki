@@ -67,7 +67,3 @@ Short objects can also be written on one line.
 
 ### Line length
 For readability, we avoid lines with more than 80 characters.
-
-## Sources
-* https://www.w3schools.com/js/js_conventions.asp
-* https://github.com/airbnb/javascript/blob/master/README.md#arrow-functions

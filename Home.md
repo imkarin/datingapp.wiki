@@ -20,9 +20,9 @@ All research will be documented in this section. This includes research about in
 
 ## Weekly progress
 Read about the progression of the app in this section. Every week, we'll document:
-* Call sessions: conclusions
-* Weekly goals
-* Updates to the code
+* [Call sessions: conclusions]()
+* [Weekly goals]()
+* [Updates to the code]()
 
 ## Sources
 Research and code sources in APA style.

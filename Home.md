@@ -16,13 +16,13 @@ To work together efficiently, it is important to establish some agreements on a 
 * [GitHub flow](https://github.com/KarinMeijvogel/datingapp/wiki/%5BA%5D-GitHub-Flow)
 
 ## Research documentation 📂
-All research will be documented in this section. This includes research about individual features, but also for the app as a whole.
+All research will be documented in [this overview](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D-Research-overview). This includes research about individual features, but also for the app as a whole.
 
 ## Weekly progress 🚀
-Read about the progression of the app in this section. Every week, we'll document:
-* [Call sessions: conclusions]()
-* [Weekly goals]()
-* [Updates to the code]()
+Read about the progression of the app in [this overview](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D-Progress-overview). Every week, we'll document:
+* Call sessions: conclusions
+* Weekly goals
+* Updates to the code
 
 ## Sources 🔎
 ### GitHub flow

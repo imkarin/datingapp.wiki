@@ -1,5 +1,3 @@
-# Code conventions & linters agreements
-
 ## Combining code styles
 Before working on this team project, every member had already set up their own list of code standards when creating their individual feature. In order to combine our codes and make sure we all follow the same coding style, we've shared these lists with each other, and came to an agreement in the middle.
 

@@ -1,0 +1,1 @@
+All research will be documented in this overview. This includes research about individual features, but also for the app as a whole.

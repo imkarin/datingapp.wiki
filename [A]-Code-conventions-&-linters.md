@@ -56,7 +56,7 @@ For complexer statements:
 
 ```
 if (kilos < 20) {
-  category = 'lightweight';
+  category = "lightweight";
 }
 ```
 
@@ -70,7 +70,7 @@ if (kilos < 20) {
 
 ```
 const person = {
-  name: 'Max',
+  name: "Max",
   age: 21
 };
 ```

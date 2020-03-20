@@ -25,6 +25,10 @@ Read about the progression of the app in [this overview](https://github.com/Kari
 * Updates to the code
 
 ## Sources 🔎
+### Code conventions
+* airbnb. (n.d.). airbnb/javascript. Retrieved March 10, 2020, from https://github.com/airbnb/javascript/blob/master/README.md#arrow-functions
+* JavaScript Style Guide. (n.d.). Retrieved March 10, 2020, from https://www.w3schools.com/js/js_conventions.asp
+
 ### GitHub flow
 * de Vries, D. (2018, September 9). Using GitHub as a team. Retrieved from https://medium.com/@dandevri/using-github-as-a-team-61f189eaa8ff
 * How to Write a Git Commit Message. (n.d.). Retrieved March 20, 2020, from https://chris.beams.io/posts/git-commit/

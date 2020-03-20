@@ -1,5 +1,5 @@
 ## Videocall sessions
-In daily videocall sessions, we'll determine the work that needs to be done and the distribution of it.
+We will be calling on **Discord** frequently, to determine the work that needs to be done and the distribution of it.
 
 * On Mondays, we'll establish the work that needs to be done this week.
 * We'll make a weekly planning, as some work depends on other work to be done first.

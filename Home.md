@@ -1,4 +1,4 @@
-Welcome to the datingapp wiki!
+**Welcome to the datingapp wiki!**
 
 This project is created for the bachelor Communication & Multimedia Design at the Amsterdam University of Applied Sciences. Our team consists of three members: Jelmer Overeem, Karin Meijvogel and Maarten Bosters.
 

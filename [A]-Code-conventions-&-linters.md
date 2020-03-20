@@ -1,16 +1,14 @@
 ## Combining code styles
 Before working on this team project, every member had already set up their own list of code standards when creating their individual feature. In order to combine our codes and make sure we all follow the same coding style, we've shared these lists with each other, and came to an agreement in the middle.
 
-The conventions we handle during this project will be listed down below. We will be using ESLint, with a shared config-file to make sure these conventions will be applied to our code.
+The conventions we handle during this project will be listed down below. We will be using **ESLint**, with a shared config-file to make sure these conventions will be applied to our code.
 
-### **Quotation marks**
-
+### Quotation marks
 All team members agreed on using double quotation marks (") for assigning strings to variables. This will make it easier for us to use single quotation marks (') when needed. For example:
 
 `let sentence = "Kayla's favourite movie is Inception.";`
 
-### **Variable names**
-
+### Variable names
 In Javascript, variable names start with a lowercase letter. Variables that consist of multiple words are written in camelcase, and the words are connected (no spaces). 
 
 ```
@@ -18,8 +16,7 @@ let age = 21;
 let firstName = "Max";
 ```
 
-### **Spaces around operators**
-
+### Spaces around operators
 Always put spaces after operators (+ - * / =) and after commas.
 
 ```
@@ -27,8 +24,7 @@ var a = b + c;
 let names = ["Max", "Nick", "Joe"];
 ```
 
-### **Identation**
-
+### Identation
 For identation of code blocks and nesting, we will use tabs.
 
 ```
@@ -37,8 +33,7 @@ function square(value) {
 }
 ```
 
-### **Statement rules**
-
+### Statement rules
 We will be ending simple statements with a semicolon.
 
 `const firstName = "Max";`
@@ -55,8 +50,7 @@ if (kilos < 20) {
 }
 ```
 
-### **Objects**
-
+### Objects
 * Use a space before the opening bracket.
 * Use a comma after each property-value pair, except the last one.
 * It's stylistic to start each property-value pair on a new line.
@@ -71,8 +65,7 @@ const person = {
 
 Short objects can also be written on one line.
 
-### **Line length**
-
+### Line length
 For readability, we avoid lines with more than 80 characters.
 
 ## Sources

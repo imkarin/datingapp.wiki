@@ -1,7 +1,6 @@
 Read about the progression of the app in this overview.
 
 ## Week 1
-* Call sessions: conclusions
 * Weekly goals
 * Updates to the code
 

@@ -20,4 +20,4 @@ To plan and keep track of our tasks, we set up a Trello board. We divided the ta
 4. Done
 
 Tasks can be labeled with: GitHub repository, frontend, backend and GitHub wiki. Here's how it looked in week one:
-![w1trello](https://i.imgur.com/Q9Evyr9.png)
+![w1trello](https://i.imgur.com/IjEJhSA.png)

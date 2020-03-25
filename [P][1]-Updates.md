@@ -11,3 +11,13 @@ We set up our Discord server and created multiple channels: a general channel, o
 
 ## Set up the repository and wiki
 Set up the homepage of the wiki and created categories for our documentation. Also created the repository with branches: `master`, `feature/matching`, `feature/profile`, `feature/distancefilter` and `fix` (for bugs).
+
+## Set up a Trello board
+To plan and keep track of our tasks, we set up a Trello board. We divided the task process in four steps:
+1. To do
+2. In progress
+3. Waiting for team review
+4. Done
+
+Tasks can be labeled with: GitHub repository, frontend, backend and GitHub wiki. Here's how it looked in week one:
+![w1trello](https://i.imgur.com/Q9Evyr9.png)

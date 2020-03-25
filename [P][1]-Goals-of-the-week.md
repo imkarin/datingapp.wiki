@@ -7,7 +7,11 @@ Create this repository to work on the project together.
 Create and organize the wiki, in which we will document our goals, research and progress.
 
 ## Make a feature requirements list
-We'll create a requirements list for features that the app needs. Through the MoSCoW method, we'll determine which features are essential, and which ones are additional.
+We'll create a requirements list for features that the app needs. Then, we'll determine which features are essential, and which ones are additional.
+
+* Make a list of possible features
+* MoSCoW features to determine which ones are needed
+* Divide features over teammates
 
 ## Set up the database
 Create a database to which our server will connect. We've decided to make a database with one collection for all users, where data like "name", "age", "movies", "likedPeople" etc. can be read, added, updated and deleted.

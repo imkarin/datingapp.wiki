@@ -2,7 +2,9 @@ Read about the progression of the app in this overview.
 
 ## Week 1
 * [Weekly goals](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Goals-of-the-week)
-* [Updates to the code](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Updates)
+* [Discord and Trello](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Discord-&-Trello)
+* [Database setup](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Database-setup)
+* [Requirements list](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Requirements-list)
 
 ## Week 2
 * Call sessions: conclusions

@@ -26,20 +26,20 @@ In this dating app, people can find and match with each other based on shared mo
 ## Feature branches
 We will work on these features through in separate GitHub branches. These will be:
 
-### feature/register
+### feature/register `Jelmer`
 We'll work on the **registration** functionality here.
 
-### feature/login
+### feature/login `Karin`
 We'll work on the **login** functionality here.
 
-### feature/profile
+### feature/profile `Jelmer`
 We'll work on the functionality to **update** the profile here: name, age, photo, movies(filter).
 
-### feature/genderagefilter
+### feature/genderagefilter `Karin`
 We'll work on the functionality to **update** the gender and age filters here, and display content (people) accordingly.
 
-### feature/distancefilter
+### feature/distancefilter `Maarten`
 We'll work on the functionality to **update** the distance filter here, and display content (people) accordingly.
 
-### feature/matching
+### feature/matching `Karin` 
 We'll work on the functionality to **like** people here, and match them when they're in each others "hasLiked" arrays.

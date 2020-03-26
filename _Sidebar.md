@@ -1,5 +1,5 @@
 ### Go to
-**Home**
+[**Home**](https://github.com/KarinMeijvogel/datingapp/wiki)
 
 **Communication**
 

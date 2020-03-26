@@ -1,6 +1,8 @@
 ### Go to
 [**Home**](https://github.com/KarinMeijvogel/datingapp/wiki)
 
+***
+
 **Communication**
 
 [Communication](https://github.com/KarinMeijvogel/datingapp/wiki/%5BA%5D-Communication)
@@ -9,16 +11,19 @@
 
 [GitHub flow](https://github.com/KarinMeijvogel/datingapp/wiki/%5BA%5D-GitHub-Flow)
 
+***
 
 **Progress**
 
 [Progress overview](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D-Progress-overview)
 
+***
 
 **Research**
 
 [Research overview](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D-Research-overview)
 
+***
 
 **Week 1**
 

@@ -13,7 +13,7 @@ In this dating app, people can find and match with each other based on shared mo
 * 🔲 `Karin` Age filter
 
 ### Could have
-* ✔️ "Pending" section on the liked page  `Karin`
+* ✔️ `Karin` "Pending" section on the liked page
 * 🔲 `Maarten` Location filter
 * _Notification when the user has a new match_
 * _Chats with matches_

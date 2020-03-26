@@ -1,5 +1,6 @@
 In this dating app, people can find and match with each other based on shared movie interests. In order to create a pleasant user experience, there are several features that need to be implemented into the app.
 
+## Requirements
 ### Must have
 * 🔲 `Jelmer` Registration page 
 * 🔲 `Karin` Login page 
@@ -21,3 +22,24 @@ In this dating app, people can find and match with each other based on shared mo
 ### Would have
 * _(Dis)liking people by swiping_
 * _Liking people by doubletapping_
+
+## Feature branches
+We will work on these features through in separate GitHub branches. These will be:
+
+### feature/register
+We'll work on the **registration** functionality here.
+
+### feature/login
+We'll work on the **login** functionality here.
+
+### feature/profile
+We'll work on the functionality to **update** the profile here: name, age, photo, movies(filter).
+
+### feature/genderagefilter
+We'll work on the functionality to **update** the gender and age filters here, and display content (people) accordingly.
+
+### feature/distancefilter
+We'll work on the functionality to **update** the distance filter here, and display content (people) accordingly.
+
+### feature/matching
+We'll work on the functionality to **like** people here, and match them when they're in each others "hasLiked" arrays.

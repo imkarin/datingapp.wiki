@@ -4,18 +4,18 @@ In this dating app, people can find and match with each other based on shared mo
 * Registration page `Jelmer`
 * Login page `Karin`
 * User profile page that can be edited (name, age, photo, movies) `Jelmer`
-* Like and dislike functionality `Karin`
-* Liked page `Karin`
+* Like and dislike functionality `Karin` ✔️
+* Liked page `Karin` ✔️
 
 ### Should have
 * Movie filter `Jelmer`
 * Gender filter `Karin`
 * Age filter `Karin`
-* Chats with matches
 
 ### Could have
-* "Pending" section on the liked page  `Karin`
+* "Pending" section on the liked page  `Karin` ✔️
 * Notification when the user has a new match
+* Chats with matches
 
 ### Would have
 * (Dis)liking people by swiping

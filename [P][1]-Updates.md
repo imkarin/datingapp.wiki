@@ -22,22 +22,3 @@ To plan and keep track of our tasks, we set up a Trello board. We divided the ta
 Tasks can be labeled with "GitHub repository", "frontend", "backend" and "GitHub wiki". Here's how it looked in week one:
 
 ![w1trello](https://i.imgur.com/IjEJhSA.png)
-
-## Set up the database
-We set up a new database with one collection for all users. Data stored per user:
-* UserID
-* Name
-* Age
-* Gender
-* Preferred genders
-* Description
-* Movies
-* Location
-* HasLiked (array with liked people)
-* HasDisliked (array with disliked/removed people)
-* Messages (with every match)
-![w1databasesketch](https://cdn.discordapp.com/attachments/690581664367247393/692374684230090824/w1database-setup.png)
-
-This is how the database looked after week 1:
-
-![w1database](https://im3.ezgif.com/tmp/ezgif-3-6f772c9fda40.gif)

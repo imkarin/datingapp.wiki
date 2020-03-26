@@ -14,7 +14,7 @@ In this dating app, people can find and match with each other based on shared mo
 
 ### Could have
 * ✔️ "Pending" section on the liked page  `Karin`
-*  🔲 `Maarten` Location filter
+* 🔲 `Maarten` Location filter
 * _Notification when the user has a new match_
 * _Chats with matches_
 

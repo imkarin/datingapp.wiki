@@ -9,11 +9,3 @@ Read about the progression of the app in this overview.
 ## Week 2
 * Weekly goals
 * Updates
-
-## Week 3
-* Weekly goals
-* Updates
-
-## Week 4
-* Weekly goals
-* Updates

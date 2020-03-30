@@ -13,10 +13,8 @@
 * [Discord and Trello](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Discord-&-Trello)
 * [Database setup](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Database-setup)
 * [Requirements list](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Requirements-list)
-* [Topic: Deployment](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B1%5D-Topic:-Deployment)
-* [Topic: Mongoose](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B1%5D-Topic:-Mongoose)
 
 **Week 2**
 * Weekly goals
-* 
-* 
+* [Topic: Deployment](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B1%5D-Topic:-Deployment)
+* [Topic: Mongoose](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B1%5D-Topic:-Mongoose)

@@ -10,8 +10,8 @@ In this dating app, people can find and match with each other based on shared mo
 
 ### Should have
 * 🔲 `Jelmer` Movie filter
-* 🔲 `Karin` Gender filter
-* 🔲 `Karin` Age filter
+* ✔️ `Karin` Gender filter
+* ✔️ `Karin` Age filter
 
 ### Could have
 * ✔️ `Karin` "Pending" section on the liked page

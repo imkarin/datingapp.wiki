@@ -9,8 +9,6 @@ We'll look into topics that we want to implement into our dating app. Since we'l
 ## Code reviews
 We want to give and receive **code feedback** from other students. We'll be sharing this repository with them, and ask them to shoot in issues with their code reviews and possible improvements.
 
-**Who reviews who?**
-
 Jelmer gets reviewed by [Nathan Keyzer]() and [Nina Pajonk](https://github.com/ninapajonk).
 
 Karin gets reviewed by [Folkert-Jan van der Pol](https://github.com/follywolly) and [Ralf Zonneveld](https://github.com/ralfz123).

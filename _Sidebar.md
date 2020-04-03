@@ -15,7 +15,7 @@
 * [Requirements list](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Requirements-list)
 
 **Week 2**
-* Weekly goals
+* [Weekly goals](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B2%5D-Goals-of-the-week)
 * [Topic: Security](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Security)
 * [Topic: Mongoose](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B1%5D-Topic:-Mongoose)
 

@@ -5,6 +5,8 @@ There are several npm packages that help encrypt passwords, and compare password
 ## Bcrypt and Scrypt
 SCrypt and BCrypt are computationally difficult algorithms, designed to store passwords through a one-way hashing function. You put your plain text password into the algorithm, and after some computation, it returns a (more complicated) output. The goal here, is to make it harder for attackers to guess your password: if an attacker only has your password as a hash, he will have to run the algorithm a massive amount of times to be able to convert it to a plain text password. So, the idea behind these algorithms is to increase the time to take a single guess (run the algorythm once), so that finding the actual password will take ages.
 
+BCrypt requires computational power to run this algorithm, while SCrypt relies on high memory requirements.
+
 ### Disadvantages
 However, there are several disadvantages to these solutions. Running the algorithm isn't only exhaustive for attackers, but also for the server: processing a register/logon event requires extensive computation, taking away from the application's resources. This is not insignificant, especially once your user database starts expanding.
 

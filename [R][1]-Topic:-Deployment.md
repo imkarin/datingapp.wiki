@@ -29,4 +29,6 @@ When it comes to app hosting, developers often have Heroku as one of their perso
 * Lets you deploy your app across multiple regions.
 * Amazing documentation that's useful for both beginners and experienced devs.
 
+Heroku seems to be a very good choice for our application, as it offers many free services and extended documentation, tutorials and support. We'll explore one more cloud platform before making our decision.
+
 ## RedHat OpenShift

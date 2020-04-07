@@ -32,3 +32,29 @@ When it comes to app hosting, developers often have Heroku as one of their perso
 Heroku seems to be a very good choice for our application, as it offers many free services and extended documentation, tutorials and support. We'll explore one more cloud platform before making our decision.
 
 ## RedHat OpenShift
+OpenShift is an open source cloud platform that offers different plans, including a free starter package. Experienced developers say it is very pleasant in use.
+
+* It supports many languages, including NodeJS.
+* Easy to use, gradual learning curve.
+* Clear, but minimalistic web interface. Very extended CLI.
+* With more experience, you can customize OpenShift however you want. For example, you can create specialized tasks for the application that you're hosting on it. 
+
+However, the free plan seems to be very limited, so as your application grows, you're quickly forced to switch over to a paid package. It is also said that the documentation is poor, and there is little support from the community (official customer support is lacking).
+
+## Our platform of choice
+Taking everything into consideration, we'll be using Heroku for the deployment of our dating app. As this platform offers the perfect balance between services/options and ease of use, it is by far the best choice for our current project. Both the GUI and Heroku command line interface are very user friendly, and there seems to be more than enough information on how to get started. Even if we happen to run into any problems, we are confident that the extended documentation and involved community will help us troubleshoot and fix this quickly.
+
+By choosing Heroku based on its user friendliness, we reserve more time for ourselves to work on the dating app's features and further research. We've already tested Heroku and deployed an older version of our app (in a different repository), which, after some trial and error, worked out fine. By the end of this week (week 3), we'll be testing and deploying the complete version of our app.
+
+## Sources
+Cloud Application Platform | Heroku. (2020, April 7). Retrieved from https://www.heroku.com/
+
+Kubernetes vs Openshift. (n.d.). Retrieved April 7, 2020, from https://www.slant.co/versus/11649/24867/~kubernetes_vs_openshift
+
+Red Hat OpenShift Container Platform, Built on Kubernetes. (n.d.). Retrieved April 7, 2020, from https://www.openshift.com/
+
+Team, D. (2018, September 15). AWS Advantages & Disadvantages | Advantages of Cloud Computing. Retrieved from https://data-flair.training/blogs/aws-advantages/
+
+Vidal, J. (2018, November 19). Google Cloud Storage: Pros/Cons and how to use it with JavaScript. Retrieved from https://medium.com/dailyjs/google-cloud-storage-pros-cons-and-how-to-use-it-with-javascript-ea9ce60a94c0
+
+Vidal, Jose. (2018, February 23). Amazon S3 pros, cons and how to use it with JavaScript. Retrieved from https://codeburst.io/amazon-s3-pros-cons-and-how-to-use-it-with-javascript-701fffc89154

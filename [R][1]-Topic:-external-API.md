@@ -12,8 +12,19 @@ IMDb has an official API called _Search Suggestions_. Unfortunately, it is **und
 IMDb also did distribute data in text files at [http://www.imdb.com/interfaces](http://www.imdb.com/interfaces).
 
 ### Why not?
-Because it is undocumented we chose to not use it, if we did we had to look everything up and combine codes pieces from other people/projects and that will make the syntax of our code much much worse.
+Because it is undocumented we chose to not use it. If we did, we had to look everything up and combine codes pieces from other people/projects and that will make the syntax of our code much much worse.
 
+
+## TMDb - The Movie Database API
+### About TMDb
+
+This API is a community build movie and TV database. They started in 2008 and since then everything has been added by the community.
+
+### Their API
+To use the Movie Database API you have to use the [npm package request](https://www.npmjs.com/package/request) to make HTTPS calls. After you signed up for an account you can apply for the _API key_, here you have to explain what your purpose is for using the API. After that you receive your unique API key. You have to put this key in the HTTPS request.
+`https://api.themoviedb.org/3/movie/76341?api_key=<<api_key>>`
+
+## OMDb - The Open Movie Database API
 
 ### Sources:
 [https://rapidapi.com/blog/how-to-use-imdb-api/](https://rapidapi.com/blog/how-to-use-imdb-api/)

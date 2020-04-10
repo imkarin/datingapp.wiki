@@ -2,7 +2,7 @@
 We want the user to see people with matching movie interests. So a user has to be able to add movies they like to their profile. We want these movies to show on their profile pages with a title, image and description about the movie. This can be done with fetching data from an external database/API.
 
 ## IMDb Search Suggestions
-**About IMDB**
+### About IMDB
 
 IMDb is the world's most popular source for movies, TV series, actors and celebrities. Their database includes millions of movies, TV series and entertainment programs.
 

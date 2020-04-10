@@ -7,7 +7,11 @@ We want the user to see people with matching movie interests. So a user has to b
 IMDb is the world's most popular source for movies, TV series, actors and celebrities. Their database includes millions of movies, TV series and entertainment programs.
 
 ### Their API
-IMDb has an official API called _Search Suggestions_. Unfortunately it is **undocumented**. 
+IMDb has an official API called _Search Suggestions_. Unfortunately, it is **undocumented**. The API has a JSON-P format and the callback parameter cannot be customized, so you cannot really implement your own requirements.
+IMDb also did distribute data in text files at [http://www.imdb.com/interfaces](http://www.imdb.com/interfaces).
+
+### Why not?
+Because it is undocumented we chose to not use it, if we did we had to look everything up and combine codes pieces from other people/projects and that will make the syntax of our code much much worse.
 
 
 ### Sources:

@@ -2,7 +2,7 @@ In this dating app, people can find and match with each other based on shared mo
 
 ## Requirements
 ### Must have
-* 🔲 `Jelmer` Registration page 
+* ✔️  `Jelmer` Registration page 
 * ✔️ `Karin` Login page 
 * 🔲 `Jelmer` User profile page that can be edited (name, age, photo, movies)
 * ✔️ `Karin` Like and dislike functionality

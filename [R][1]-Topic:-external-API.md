@@ -6,6 +6,9 @@ We want the user to see people with matching movie interests. So a user has to b
 
 IMDb is the world's most popular source for movies, TV series, actors and celebrities. Their database includes millions of movies, TV series and entertainment programs.
 
+### Their API
+IMDb has an official API called _Search Suggestions_.
+
 
 ### Sources:
 [https://rapidapi.com/blog/how-to-use-imdb-api/](https://rapidapi.com/blog/how-to-use-imdb-api/)

@@ -3,6 +3,7 @@ We want the user to see people with matching movie interests. So a user has to b
 
 ## IMDb Search Suggestions
 **About IMDB**
+
 IMDb is the world's most popular source for movies, TV series, actors and celebrities. Their database includes millions of movies, TV series and entertainment programs.
 
 

@@ -9,7 +9,7 @@ In this dating app, people can find and match with each other based on shared mo
 * ✔️ `Karin` Liked page 
 
 ### Should have
-* 🔲 `Jelmer` Display people based on shared movies
+* ✔️ `Jelmer` Display people based on shared movies
 * ✔️ `Karin` Gender filter
 * ✔️ `Karin` Age filter
 

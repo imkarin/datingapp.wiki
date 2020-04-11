@@ -34,7 +34,6 @@ We chose this API because the [documentation](https://developers.themoviedb.org/
 They also offer high-resolution posters and their poster database gets updated every day.
 It's a widely used API, so that gives us the trust and the certainty that it is legit.
 
-## OMDb - The Open Movie Database API
 
 ### Sources:
 RapidAPI. (n.d.). How to use the IMDb API on RapidAPI. Retrieved April 10, 2020, from https://rapidapi.com/blog/how-to-use-imdb-api/

@@ -38,5 +38,7 @@ It's a widely used API, so that gives us the trust and the certainty that it is 
 
 ### Sources:
 [https://rapidapi.com/blog/how-to-use-imdb-api/](https://rapidapi.com/blog/how-to-use-imdb-api/)
+
 [https://stackoverflow.com/questions/1966503/does-imdb-provide-an-api](https://stackoverflow.com/questions/1966503/does-imdb-provide-an-api)
+
 [https://help.imdb.com/article/imdb/general-information/what-is-imdb/G836CY29Z4SGNMK5?ref_=__seemr#](https://help.imdb.com/article/imdb/general-information/what-is-imdb/G836CY29Z4SGNMK5?ref_=__seemr#)

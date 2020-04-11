@@ -32,6 +32,8 @@ Strategy can be used to "tune" the compression algorithm, this only affects the 
 `res.flush()` is a method to force the compressed response to be flushed to the client.
 
 ## Sources
+Wilson, D. (2019, March 18). npm: compression. Retrieved April 11, 2020, from https://www.npmjs.com/package/compression
+
 [https://varvy.com/pagespeed/enable-compression.html](https://varvy.com/pagespeed/enable-compression.html)
 
 [https://www.npmjs.com/package/compression](https://www.npmjs.com/package/compression)

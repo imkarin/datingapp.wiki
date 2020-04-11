@@ -12,12 +12,16 @@ This package is a compression middleware that supports two compression ways:
 The middleware will compress the response bodies that traverse through the middleware based on specific options you can give.
 
 **Filter**
+
 You can set a filter for the middleware to decide if the response should be compressed.
 
 **Level**
+
 You can set a level for the zlib compression. A higher level will give you better compression, but it takes more time to complete. A lower level gives you less compression but is faster.
 
 **memLevel**
+
 With memLevel you can specify how much memory should be assigned for the compression state.
 
 **Strategy**
+

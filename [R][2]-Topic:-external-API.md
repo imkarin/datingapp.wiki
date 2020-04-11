@@ -37,8 +37,8 @@ It's a widely used API, so that gives us the trust and the certainty that it is 
 ## OMDb - The Open Movie Database API
 
 ### Sources:
-[https://rapidapi.com/blog/how-to-use-imdb-api/](https://rapidapi.com/blog/how-to-use-imdb-api/)
+RapidAPI. (n.d.). How to use the IMDb API on RapidAPI. Retrieved April 10, 2020, from https://rapidapi.com/blog/how-to-use-imdb-api/
 
-[https://stackoverflow.com/questions/1966503/does-imdb-provide-an-api](https://stackoverflow.com/questions/1966503/does-imdb-provide-an-api)
+Does IMDB provide an API? (2009, December 27). Retrieved April 11, 2020, from https://stackoverflow.com/questions/1966503/does-imdb-provide-an-api
 
-[https://help.imdb.com/article/imdb/general-information/what-is-imdb/G836CY29Z4SGNMK5?ref_=__seemr#](https://help.imdb.com/article/imdb/general-information/what-is-imdb/G836CY29Z4SGNMK5?ref_=__seemr#)
+IMDb | Help. (n.d.). Retrieved April 10, 2020, from https://help.imdb.com/article/imdb/general-information/what-is-imdb/G836CY29Z4SGNMK5?ref_=__seemr#

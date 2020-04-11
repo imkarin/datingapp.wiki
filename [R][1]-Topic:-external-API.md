@@ -30,7 +30,9 @@ With the npm request package you can simply request any movie, TV and actors. Li
 `request(https://api.themoviedb.org/3/movie/76341?api_key=<<api_key>>)`
 
 ### Why?
-We chose this API because the [documentation](https://developers.themoviedb.org/) is very elaborate. The data has many many details.
+We chose this API because the [documentation](https://developers.themoviedb.org/) is very elaborate. The data has many many details, this gives us a lot of freedom and a wide range of data to choose from.
+They also offer high-resolution posters and their poster database gets updated every day.
+It's a widely used API, so that gives us the trust and the certainty that it is legit.
 
 ## OMDb - The Open Movie Database API
 

@@ -34,8 +34,6 @@ Strategy can be used to "tune" the compression algorithm, this only affects the 
 ## Sources
 Wilson, D. (2019, March 18). npm: compression. Retrieved April 11, 2020, from https://www.npmjs.com/package/compression
 
-[https://varvy.com/pagespeed/enable-compression.html](https://varvy.com/pagespeed/enable-compression.html)
+Sexton, P. (2016, May 27). How to enable compression and gzip for page speed. Retrieved April 11, 2020, from https://varvy.com/pagespeed/enable-compression.html
 
-[https://www.npmjs.com/package/compression](https://www.npmjs.com/package/compression)
-
-[https://expressjs.com/en/advanced/best-practice-performance.html#use-gzip-compression](https://expressjs.com/en/advanced/best-practice-performance.html#use-gzip-compression)
+Performance Best Practices Using Express in Production. (n.d.). Retrieved April 11, 2020, from https://expressjs.com/en/advanced/best-practice-performance.html#use-gzip-compression

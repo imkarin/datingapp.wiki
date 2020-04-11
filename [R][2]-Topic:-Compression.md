@@ -30,3 +30,10 @@ Strategy can be used to "tune" the compression algorithm, this only affects the 
 **res.flush**
 
 `res.flush()` is a method to force the compressed response to be flushed to the client.
+
+## Sources
+[https://varvy.com/pagespeed/enable-compression.html](https://varvy.com/pagespeed/enable-compression.html)
+
+[https://www.npmjs.com/package/compression](https://www.npmjs.com/package/compression)
+
+[https://expressjs.com/en/advanced/best-practice-performance.html#use-gzip-compression](https://expressjs.com/en/advanced/best-practice-performance.html#use-gzip-compression)

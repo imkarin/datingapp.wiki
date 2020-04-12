@@ -17,7 +17,7 @@
 **Week 2**
 * [Weekly goals](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B2%5D-Goals-of-the-week)
 * [Topic: Security](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Security)
-* [Topic: external API](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-external-API)
+* [Topic: external API (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-external-API-(Jelmer-Overeem))
 * [Topic: Compression](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Compression)
 
 **Week 3**

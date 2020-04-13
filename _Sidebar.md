@@ -16,7 +16,7 @@
 
 **Week 2**
 * [Weekly goals](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B2%5D-Goals-of-the-week)
-* [Topic: Password hashing (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Security)
+* [Topic: Password hashing (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Password-hashing)
 * [Topic: External API (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-external-API-(Jelmer-Overeem))
 * [Topic: Compression (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Compression-(Jelmer-Overeem))
 

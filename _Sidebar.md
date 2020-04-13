@@ -21,7 +21,7 @@
 * [Topic: Compression (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Compression-(Jelmer-Overeem))
 
 **Week 3**
-* [Topic: Deployment (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B1%5D-Topic:-Deployment-(Karin-Meijvogel))
+* [Topic: Deployment (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B3%5D-Topic:-Deployment-(Karin-Meijvogel))
 
 ***
 

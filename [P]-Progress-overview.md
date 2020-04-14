@@ -13,4 +13,5 @@ Read about the progression of the app in this overview.
 * [Topic: Compression (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Compression-(Jelmer-Overeem))
 
 ## Week 3
+* [Weekly goals](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B3%5D-Goals-of-the-week)
 * [Topic: Deployment (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B3%5D-Topic:-Deployment-(Karin-Meijvogel))

@@ -16,12 +16,12 @@
 
 **Week 2**
 * [Weekly goals](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B2%5D-Goals-of-the-week)
-* [Topic: Password hashing (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Password-hashing-(Karin-Meijvogel))
-* [Topic: External API (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-external-API-(Jelmer-Overeem))
-* [Topic: Compression (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Compression-(Jelmer-Overeem))
+* [Topic: Password hashing](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Password-hashing-(Karin-Meijvogel))
+* [Topic: External API](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-external-API-(Jelmer-Overeem))
+* [Topic: Compression](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Compression-(Jelmer-Overeem))
 
 **Week 3**
-* [Topic: Deployment (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B3%5D-Topic:-Deployment-(Karin-Meijvogel))
+* [Topic: Deployment](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B3%5D-Topic:-Deployment-(Karin-Meijvogel))
 
 ***
 

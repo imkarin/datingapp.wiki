@@ -7,5 +7,10 @@ Read about the progression of the app in this overview.
 * [Requirements list](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B1%5D-Requirements-list)
 
 ## Week 2
-* Weekly goals
-* Updates
+* [Weekly goals](https://github.com/KarinMeijvogel/datingapp/wiki/%5BP%5D%5B2%5D-Goals-of-the-week)
+* [Topic: Password Hashing (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Password-hashing-(Karin-Meijvogel))
+* [Topic: External API (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-external-API-(Jelmer-Overeem))
+* [Topic: Compression (Jelmer Overeem)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B2%5D-Topic:-Compression-(Jelmer-Overeem))
+
+## Week 3
+* [Topic: Deployment (Karin Meijvogel)](https://github.com/KarinMeijvogel/datingapp/wiki/%5BR%5D%5B3%5D-Topic:-Deployment-(Karin-Meijvogel))

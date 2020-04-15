@@ -28,7 +28,7 @@ We've decided to use Argon2 to hash our user passwords. Since we focus on a plea
 * Argon2 is quickly gaining popularity and is becoming more and more widely used. Despite it being fairly young, it won the Password Hashing Contest in 2015. As we are only beginners, this plays a big role for us. By using an algorithm that is well-known and proven to be effective, we encounter the least possible amount of problems. If we do run into errors, there will be lots of resources available for us to troubleshoot and fix.
 
 ### Implementation in our code
-First, we use Argon2 to hash a password that's given on registration. The hashed password gets saved in the new user object, in the database. We've chosen to use Argon2's standard, recommended parameters for computational cost: `t = 3` for iteration, `p = 1` for parallelism and `m=4096`. This provides a decent balance between the time it costs to handle the password hashing, and the strength of its security.
+First, we use Argon2 to hash a password that's given on registration. The hashed password gets saved in the new user object, in the database. We've chosen to use Argon2's standard, recommended parameters for computational cost: `t = 3` for iteration, `p = 1` for parallelism and `m = 4096`. This provides a decent balance between the time it costs to handle the password hashing, and the strength of its security.
 
 You can see this in the server file: [index.js, line #319](https://github.com/KarinMeijvogel/datingapp/blob/master/index.js#L319).
 
